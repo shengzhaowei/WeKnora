@@ -957,6 +957,7 @@ export default {
     "channelWeb": "網頁端",
     "channelWechat": "微信",
     "channelWecom": "企業微信",
+    "channelWecomDrive": "企業微信微盤",
     "urlSource": "來源網址"
   },
   "knowledgeEditor": {
@@ -966,6 +967,7 @@ export default {
       "filterEntity": "實體",
       "filterSummary": "摘要",
       "filterSynthesis": "綜合",
+      "sources": "來源文件",
       "version": "v{ver}",
       "viewInGraph": "在圖譜中查看"
     }

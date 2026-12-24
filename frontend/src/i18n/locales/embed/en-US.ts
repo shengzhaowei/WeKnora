@@ -957,6 +957,7 @@ export default {
     "channelWeb": "Web",
     "channelWechat": "WeChat",
     "channelWecom": "WeCom",
+    "channelWecomDrive": "WeCom Drive",
     "urlSource": "Source URL"
   },
   "knowledgeEditor": {
@@ -966,6 +967,7 @@ export default {
       "filterEntity": "Entities",
       "filterSummary": "Summaries",
       "filterSynthesis": "Synthesis",
+      "sources": "Source documents",
       "version": "v{ver}",
       "viewInGraph": "View in Graph"
     }

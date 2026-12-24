@@ -957,6 +957,7 @@ export default {
     "channelWeb": "웹",
     "channelWechat": "WeChat",
     "channelWecom": "WeCom",
+    "channelWecomDrive": "WeCom 드라이브",
     "urlSource": "원본 URL"
   },
   "knowledgeEditor": {
@@ -966,6 +967,7 @@ export default {
       "filterEntity": "엔티티",
       "filterSummary": "요약",
       "filterSynthesis": "종합",
+      "sources": "원본 문서",
       "version": "v{ver}",
       "viewInGraph": "그래프에서 보기"
     }
